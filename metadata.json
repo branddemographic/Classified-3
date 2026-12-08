@@ -1,0 +1,6 @@
+{
+  "name": "Klaudius",
+  "description": "Automated classified websites and internal business growth ecosystem for operational companies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
